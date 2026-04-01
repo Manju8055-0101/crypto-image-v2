@@ -34,19 +34,20 @@ Open [http://localhost:5173](http://localhost:5173).
 
 ### Backend API (required for signup / login)
 
-The React app calls `http://localhost:8000`. You must run the FastAPI server **in a second terminal** while the frontend runs.
+The React app calls `VITE_API_URL` (see `.env`). By default in this repo it is set to `http://127.0.0.1:8001`.
+You must run the FastAPI server **in a second terminal** while the frontend runs.
 
 ```bash
 cd crypto-image/backend
 pip install -r requirements.txt
-copy .env.example .env   # Windows: edit .env with your MySQL password
-python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
+copy .env.example .env   # Windows: edit .env if you want MySQL credentials
+python -m uvicorn main:app --reload --host 127.0.0.1 --port 8001
 ```
 
 **Windows:** double‑click `backend/run_server.bat` (same as the command above).
 
-- API docs: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
-- Ensure MySQL is running and database `crypto_image` exists (see `backend/schema.sql`).
+- API docs: [http://127.0.0.1:8001/docs](http://127.0.0.1:8001/docs)
+- Ensure MySQL is running and database `crypto_image` exists (see `backend/schema.sql`) if you use MySQL.
 
 ### Build
 
