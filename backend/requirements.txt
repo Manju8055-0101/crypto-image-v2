@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+aiomysql
+aiosqlite
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+email-validator
+
