@@ -26,6 +26,7 @@ dist-ssr
 # Environment / secrets
 .env
 backend/.env
+.env.example .env
 
 # Python backend artifacts
 backend/__pycache__/
